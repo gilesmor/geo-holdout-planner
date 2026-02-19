@@ -1,5 +1,7 @@
 # Geo-Holdout Test Planner
 
+**[Try the live app →](https://geo-holdout-planner-5aqhs8hwhhhkn8s8kfh5hu.streamlit.app/)**
+
 A Streamlit tool for planning geo-holdout experiments to measure advertising incrementality.
 
 Upload DMA-level conversion data and the tool will:
